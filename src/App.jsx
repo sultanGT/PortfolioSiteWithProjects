@@ -1,15 +1,11 @@
 import './App.css'
 import { useForm, ValidationError } from '@formspree/react';
 import { useEffect, useRef, useState } from 'react';
-import {
-  FaWindows,
-  FaMicrosoft
-} from "react-icons/fa";
-import { SiLinux } from "react-icons/si";
-import { VscAzure } from "react-icons/vsc";
 import { Award, BookOpen, GraduationCap } from "lucide-react";
-
-
+import Prism from "prismjs";
+import "prismjs/components/prism-bash";
+import "prismjs/themes/prism-tomorrow.css";
+import healthCheckScript from "./script/health-check.sh?raw";
 
 
 
@@ -372,9 +368,9 @@ useEffect(() => {
 </div>
 
         <div className="project-info">
-          <span className="project-status project-status-wip">
-            Work in Progress
-          </span>
+<span className="project-status project-status-complete">
+  Completed
+</span>
 
           <h2>Linux Server Monitoring & Automation</h2>
 
@@ -392,19 +388,75 @@ useEffect(() => {
             <span>VirtualBox</span>
           </div>
 
-          <a
-            href="https://github.com/sultanGT/linux-infrastructure-lab"
-            target="_blank"
-            rel="noreferrer"
-            className="project-button"
-          >
-            View on GitHub
-          </a>
+
+<div className="project-actions">
+  <a
+    href="https://github.com/sultanGT/linux-infrastructure-server"
+    target="_blank"
+    rel="noreferrer"
+    className="project-button"
+  >
+    View on GitHub
+  </a>
+
+  <button
+    type="button"
+    className="project-button"
+    onClick={() =>
+      document.getElementById("linux-script-dialog")?.showModal()
+    }
+  >
+    View Script
+  </button>
+</div>
+
         </div>
       </article>
 
     </div>
   </div>
+
+
+{/* Linux Script Overlay */}
+<dialog id="linux-script-dialog" className="linux-script-dialog">
+  <div className="linux-dialog-header">
+    <div>
+      <span className="linux-dialog-label">BASH SCRIPT</span>
+      <h2>health-check.sh</h2>
+    </div>
+
+    <button
+      type="button"
+      className="linux-dialog-close"
+      onClick={() =>
+        document.getElementById("linux-script-dialog")?.close()
+      }
+      aria-label="Close script"
+    >
+      ×
+    </button>
+  </div>
+
+
+<div className="linux-script-body">
+  <pre className="language-bash">
+    <code
+      className="language-bash"
+      dangerouslySetInnerHTML={{
+        __html: Prism.highlight(
+          healthCheckScript,
+          Prism.languages.bash,
+          "bash"
+        ),
+      }}
+    />
+  </pre>
+</div>
+
+
+</dialog>
+
+
 </section>
 
 
