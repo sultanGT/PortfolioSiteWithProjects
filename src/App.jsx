@@ -413,8 +413,50 @@ useEffect(() => {
         </div>
       </article>
 
+{/* End-to-End DevOps CI/CD Platform */}
+<article className="project-card project-card-wip">
+
+<div className="project-image project-video">
+    <div className="project-placeholder project-placeholder-wip">
+      <span>DEVOPS CI/CD</span>
+      <small>PROJECT IN DEVELOPMENT</small>
     </div>
   </div>
+
+  <div className="project-info">
+    <span className="project-status project-status-wip">
+      Work in Progress
+    </span>
+
+    <h2>End-to-End DevOps CI/CD Platform</h2>
+
+    <p>
+      Developing an end-to-end DevOps platform featuring a
+      Python web application, Docker containerisation,
+      automated CI/CD pipelines with GitHub Actions,
+      Kubernetes orchestration, infrastructure automation
+      using Terraform, and monitoring with Prometheus
+      and Grafana.
+    </p>
+
+    <div className="project-tech">
+      <span>Python</span>
+      <span>Docker</span>
+      <span>GitHub Actions</span>
+      <span>Kubernetes</span>
+      <span>Terraform</span>
+      <span>Prometheus</span>
+      <span>Grafana</span>
+    </div>
+
+  </div>
+</article>
+
+
+    </div>
+  </div>
+
+  
 
 
 {/* Linux Script Overlay */}

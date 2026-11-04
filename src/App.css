@@ -390,7 +390,7 @@ a {
   position: relative;
   width: 100%;
   min-height: auto;
-  padding: 70px 5%;
+  padding: 70px 8%;
   background: #ffffff;
   color: #111827;
   border-top: 1px solid #d1d5db;
@@ -398,13 +398,14 @@ a {
 
 .projects-container {
   width: 100%;
-  max-width: 1500px;
+  max-width: 1250px;
   margin: 0 auto;
+  padding: 0;
 
-  display: grid;
-  grid-template-columns: 30% minmax(0, 1fr);
-  gap: 5%;
-  align-items: center;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 35px;
 }
 
 .projects-title {
@@ -413,11 +414,11 @@ a {
   align-items: flex-start;
   text-align: left;
 
+  width: 100%;
   min-width: 0;
   margin: 0;
   padding: 0;
-
-  transform: translateX(50px);
+  transform: none;
 }
 
 .projects-eyebrow {
@@ -427,9 +428,9 @@ a {
 
   color: #64748b;
   font-family: 'Roboto', sans-serif;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 600;
-  letter-spacing: 1.5px;
+  letter-spacing: 2px;
 }
 
 .projects-dot {
@@ -441,16 +442,15 @@ a {
 }
 
 .projects-title h1 {
-  margin: 26px 0 18px;
+  margin: 20px 0 18px;
 
-  color: #111827;
+  color: #111111;
   font-family: 'Raleway', sans-serif;
-  font-size: clamp(32px, 3vw, 44px);
+  font-size: clamp(26px, 3vw, 38px);
   font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -1.2px;
+  line-height: 1.2;
+  letter-spacing: -1px;
 }
-
 .projects-title h1 span {
   color: #347ca5;
   font-style: italic;
@@ -2241,18 +2241,3 @@ footer {
   padding-right: 5%;
 }
 
-/* Projects */
-.projects-section {
-  padding-left: 0;
-  padding-right: 0;
-}
-
-.projects-title,
-.projects-grid {
-  width: 100%;
-  max-width: 1500px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 5%;
-  padding-right: 5%;
-}
