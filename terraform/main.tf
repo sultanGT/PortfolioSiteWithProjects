@@ -1,6 +1,6 @@
 
 resource "github_repository" "portfolio" {
-  name = "sultanGT.github.io"
+  name = "PortfolioSiteWithProjects"
 
   allow_merge_commit = false
   allow_rebase_merge = false
